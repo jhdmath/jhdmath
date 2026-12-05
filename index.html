@@ -374,6 +374,24 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
 .schedule-closed:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
 .schedule-closed-label { display: flex; margin-bottom: 3px; }
 .schedule-closed-label span { padding: 1px 8px; border-radius: 3px; background: #f1eeee; color: #794041; font: 700 11px/1.7 var(--sans); }
+
+@media (min-width:761px) {
+  @supports (grid-template-rows: subgrid) {
+    .theme-a #time .plans { row-gap: 0; }
+    .theme-a #time .plan {
+      display: grid;
+      grid-row: 1 / span 3;
+      grid-template-rows: subgrid;
+    }
+    .theme-a #time .plan:hover { transform: none; }
+    .theme-a #time .ph { min-height: 0; }
+    .theme-a #time .pp { margin-top: 5px; line-height: 1.35; }
+    .theme-a #time .schedule-times { padding-block: 12px 3px; }
+    .theme-a #time .schedule-times li { padding-block: 2px; }
+    .theme-a #time .schedule-closed:not(:last-child) { margin-bottom: 5px; padding-bottom: 5px; }
+    .theme-a #time .card-subjects { padding-top: 10px; margin-top: 8px; }
+  }
+}
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.documentElement.animate){document.documentElement.classList.add('tw');setTimeout(function(){var t=document.getElementById('time');if(t)t.classList.add('wow-ready','wow-on')},4000)}</script>
 </head><body class="theme-a"><header class="top"><div class="wrap"><div class="header-identity"><a class="brand" href="#time">정형돈수학학원<span>내신 수능 대비</span></a><button class="share-button" type="button" aria-label="홈페이지 공유"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-4 4 4-4 4 4M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg><span>공유</span></button></div><nav aria-label="주요 메뉴"><a href="#time">시간표·수강료</a><a href="#intro">학원 소개</a><a href="#how">수업 방식</a><a href="#admissions">입시 정보</a><a href="#rules">학원 규정</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a></nav></div></header><main class="wrap"><section id="time"><div class="eyebrow">전주 인후동 중 · 고등 수학 · 내신 · 수능 대비</div><div class="schedule-heading"><h1>시간표 · 수강료</h1><p>2026년 12월 기준</p></div><div class="plans">
