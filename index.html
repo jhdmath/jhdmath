@@ -392,6 +392,29 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
     .theme-a #time .card-subjects { padding-top: 10px; margin-top: 8px; }
   }
 }
+
+#admissions { padding-bottom: 33px; }
+#exam-analysis { padding-top: 36px; padding-bottom: 42px; border-top: 1px solid var(--rule); }
+#exam-analysis .admissions-number { white-space: nowrap; }
+#exam-analysis .exam-archive { margin: 20px 0 0; border: 0; }
+#exam-analysis .exam-archive summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 13px 17px; border: 1px solid var(--rule); color: var(--accent);
+  font: 600 14px/1.55 var(--sans); cursor: pointer; list-style: none;
+}
+#exam-analysis .exam-archive summary::-webkit-details-marker { display: none; }
+#exam-analysis .exam-archive summary::before, #exam-analysis .exam-archive summary::after { content: none; }
+#exam-analysis .exam-archive summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+#exam-analysis .exam-toggle-open, #exam-analysis .exam-archive[open] .exam-toggle-closed { display: none; }
+#exam-analysis .exam-archive[open] .exam-toggle-open { display: inline; }
+#exam-analysis .exam-archive[open] summary { margin-bottom: 14px; }
+#exam-analysis .exam-toggle-icon::after { content: '+'; font-size: 19px; }
+#exam-analysis .exam-archive[open] .exam-toggle-icon::after { content: '−'; }
+@media (min-width:761px) { #exam-analysis .admissions-link { grid-template-columns: 116px minmax(0,1fr) 124px; } }
+@media (max-width:760px) {
+  #admissions { padding-bottom: 28px; }
+  #exam-analysis { padding-block: 28px; }
+}
 </style>
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.documentElement.animate){document.documentElement.classList.add('tw');setTimeout(function(){var t=document.getElementById('time');if(t)t.classList.add('wow-ready','wow-on')},4000)}</script>
 </head><body class="theme-a"><header class="top"><div class="wrap"><div class="header-identity"><a class="brand" href="#time">정형돈수학학원<span>내신 수능 대비</span></a><button class="share-button" type="button" aria-label="홈페이지 공유"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-4 4 4-4 4 4M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg><span>공유</span></button></div><nav aria-label="주요 메뉴"><a href="#time">시간표·수강료</a><a href="#intro">학원 소개</a><a href="#how">수업 방식</a><a href="#admissions">입시 정보</a><a href="#rules">학원 규정</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a></nav></div></header><main class="wrap"><section id="time"><div class="eyebrow">전주 인후동 중 · 고등 수학 · 내신 · 수능 대비</div><div class="schedule-heading"><h1>시간표 · 수강료</h1><p>2026년 12월 기준</p></div><div class="plans">
@@ -523,7 +546,47 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
       <p>고1·고2 수학 등급컷과 같은 등급 안의 점수 차이</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
     </a>
   </div>
-</section><section id="rules">
+</section>
+<section id="exam-analysis" aria-labelledby="exam-analysis-title">
+  <div class="sec"><span class="badge">내신 자료</span><h2 id="exam-analysis-title">기출 분석 시리즈</h2></div>
+  <p class="admissions-lead">학교별 수학 시험의 출제 특징과 기출 문제·해설을 확인할 수 있습니다.</p>
+  <div class="admissions-list">
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224504333070" target="_blank" rel="noopener">
+      <span class="admissions-number">고2 · 기하</span><h3>전라고 2026년 2학기 기말고사</h3>
+      <p>공간좌표·벡터와 도형의 방정식 출제 비중, 문항별 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224503198684" target="_blank" rel="noopener">
+      <span class="admissions-number">고2 · 미적분Ⅰ</span><h3>전주여고 2026년 2학기 기말고사</h3>
+      <p>도함수의 활용에 배점이 집중된 시험의 출제 구성과 문항별 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224426803619" target="_blank" rel="noopener">
+      <span class="admissions-number">고2 · 미적분Ⅰ</span><h3>전주여고 2026년 2학기 중간고사</h3>
+      <p>9월 28일 시행 시험의 기출 문제와 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224426801109" target="_blank" rel="noopener">
+      <span class="admissions-number">고1 · 공통수학2</span><h3>전주여고 2026년 2학기 중간고사</h3>
+      <p>9월 28일 시행 시험의 기출 문제와 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+  </div>
+  <details class="exam-archive">
+    <summary><span class="exam-toggle-closed">이전 기출 분석 3편 보기</span><span class="exam-toggle-open">이전 기출 분석 접기</span><span class="exam-toggle-icon" aria-hidden="true"></span></summary>
+    <div class="admissions-list">
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224413760069" target="_blank" rel="noopener">
+      <span class="admissions-number">중3 · 수학</span><h3>서신중 2026년 2학기 중간고사</h3>
+      <p>중3 2학기 기출 문제와 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224412526334" target="_blank" rel="noopener">
+      <span class="admissions-number">공통수학2</span><h3>양현고 2025년 2학기 중간고사</h3>
+      <p>공통수학2 기출 문제와 해설</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    <a class="admissions-link" href="https://blog.naver.com/doni8438/224330265013" target="_blank" rel="noopener">
+      <span class="admissions-number">중3 · 수학</span><h3>전주동중 1학기 2차고사</h3>
+      <p>4개년 기출문제 출제 분석</p><span class="admissions-read">블로그에서 읽기 <span aria-hidden="true">↗</span><span class="sr-only"> (새 창)</span></span>
+    </a>
+    </div>
+  </details>
+</section>
+<section id="rules">
   <div class="sec"><span class="badge">학원 규정</span><h2>미리 알려 드립니다</h2></div>
   <ol class="rules">
     <li><div><b>환불 · 보강</b><p>환불은 전북교육청 기준에 따릅니다. 결석 보강 여부는 결석 사유와 수업 일정을 고려해 개별 안내합니다.</p></div></li>
