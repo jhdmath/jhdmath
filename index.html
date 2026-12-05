@@ -371,6 +371,7 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
 .plan .schedule-times del b, .plan .schedule-times del span { color: inherit; text-decoration: line-through; }
 .plan .schedule-times li span { white-space: nowrap; }
 .schedule-closed { border-bottom: 1px solid #dfdfdf; margin-bottom: 8px; padding-bottom: 8px; }
+.schedule-closed:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
 .schedule-closed-label { display: flex; margin-bottom: 3px; }
 .schedule-closed-label span { padding: 1px 8px; border-radius: 3px; background: #f1eeee; color: #794041; font: 700 11px/1.7 var(--sans); }
 </style>
@@ -378,9 +379,14 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
 </head><body class="theme-a"><header class="top"><div class="wrap"><div class="header-identity"><a class="brand" href="#time">정형돈수학학원<span>내신 수능 대비</span></a><button class="share-button" type="button" aria-label="홈페이지 공유"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-4 4 4-4 4 4M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg><span>공유</span></button></div><nav aria-label="주요 메뉴"><a href="#time">시간표·수강료</a><a href="#intro">학원 소개</a><a href="#how">수업 방식</a><a href="#admissions">입시 정보</a><a href="#rules">학원 규정</a><a href="#faq">자주 묻는 질문</a><a href="#map">오시는 길</a></nav></div></header><main class="wrap"><section id="time"><div class="eyebrow">전주 인후동 중 · 고등 수학 · 내신 · 수능 대비</div><div class="schedule-heading"><h1>시간표 · 수강료</h1><p>2026년 12월 기준</p></div><div class="plans">
     <div class="plan">
       <div class="ph"><span class="pg">중등</span><span class="pf">주 4회</span><span class="pp">월 25만 원</span></div>
-      <ul>
-        <li><b>화 · 수 · 목 · 금</b> 17:00 – 18:20</li>
-      </ul>
+      <div class="schedule-times">
+        <div class="schedule-closed">
+          <div class="schedule-closed-label"><span>마감</span></div>
+          <ul>
+            <li><del><b>화 · 수 · 목 · 금</b> <span>17:00 – 18:20</span></del></li>
+          </ul>
+        </div>
+      </div>
     <div class="card-subjects"><h3>수강 과목</h3><p>중2,3 수학 심화</p><p class="card-note">이 시간에 선행 수업은 하지 않습니다</p></div></div>
     <div class="plan">
       <div class="ph"><span class="pg">예비고1 · 고1</span><span class="pf">주 3회</span><span class="pp">월 35만 원</span></div>
@@ -400,10 +406,15 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
     <div class="card-subjects"><h3>수강 과목</h3><p>공통수학1<br>공통수학2</p></div></div>
     <div class="plan">
       <div class="ph"><span class="pg pg-extended">예비고2, 고2 · 고3</span><span class="pf">주 3회</span><span class="pp">1과목 월 40만 원<br>2과목 월 45만 원</span></div>
-      <ul>
-        <li><b>수 · 금</b> 18:30 – 20:30</li>
-        <li><b>토요일</b> 16:00 – 18:00</li>
-      </ul>
+      <div class="schedule-times">
+        <div class="schedule-closed">
+          <div class="schedule-closed-label"><span>마감</span></div>
+          <ul>
+            <li><del><b>수 · 금</b> <span>18:30 – 20:30</span></del></li>
+            <li><del><b>토요일</b> <span>16:00 – 18:00</span></del></li>
+          </ul>
+        </div>
+      </div>
 
     <div class="card-subjects"><h3>수강 과목</h3><p>대수<br>미적분Ⅰ<br>확률과 통계<br>기하<br>미적분Ⅱ<br>수능대비</p></div></div>
   </div><p class="schedule-note">고등 선행 수업을 원하시는 중학생 학부모님께서는 따로 문의 부탁드립니다.</p><div class="schedule-foot"><a class="cta" href="sms:01073068438">상담 문자 <small>010-7306-8438</small><span aria-hidden="true">↗</span></a></div></section><section id="enrollment"><div class="sec"><h2>수강 안내</h2></div><div class="enroll-group"><div class="enroll-heading"><span>01</span><h3>고2 · 고3 수강 기준</h3></div><div class="enroll-content"><div class="plan-group">
