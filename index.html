@@ -815,6 +815,28 @@ html.tw #time:not(.wow-on) .plan,html.tw #time:not(.wow-on) .eyebrow,html.tw #ti
     });
   });
   if ('IntersectionObserver' in window && !reduce.matches) {
+    const report = document.getElementById('report');
+    if (report && report.animate) {
+      const animations = [];
+      const entrance = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        entrance.disconnect();
+        if (reduce.matches || report.matches(':focus-within')) return;
+        report.querySelectorAll('h2, .report-intro, img, figcaption, .admissions-list').forEach((item, i) => {
+          animations.push(item.animate([
+            {opacity:0, transform:'translateY(16px)'},
+            {opacity:1, transform:'translateY(0)'}
+          ], {duration:720, delay:i*160, easing:'cubic-bezier(.33,1,.67,1)', fill:'backwards'}));
+        });
+      }, {threshold:0.05, rootMargin:'0px 0px -20px 0px'});
+      function stopEntrance() {
+        entrance.disconnect();
+        animations.forEach(animation => animation.cancel());
+      }
+      report.addEventListener('focusin', stopEntrance, {once:true});
+      reduce.addEventListener('change', stopEntrance, {once:true});
+      entrance.observe(report);
+    }
     const targets = document.querySelectorAll('#enrollment .sec, .intro-copy > *, #about > .sec, #about .about-copy > p, #how > .sec, .methods > .item, .books, #rules > .sec, #rules .rules > li, #faq > .sec, #faq details, #map > *');
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
